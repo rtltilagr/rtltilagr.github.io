@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>山野春色_山野春色自然影像_山野春色户外视频品牌</title>
+<meta name="description" content="山野春色官方网站，专注自然户外与春季山野影像的原创视频品牌，汇聚专业创作者，记录真实山野春色，打造值得信赖的高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d3a'/%3E%3Cpath d='M10 46 L26 20 L38 38 L46 28 L54 46 Z' fill='%23cfe6b8'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23f2c14e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green-deep:#2f5d3a;
+  --green-mid:#4d7c4f;
+  --green-light:#e7f0dd;
+  --earth:#8a6b4d;
+  --earth-light:#f4ece0;
+  --amber:#e0a03c;
+  --ink:#22301f;
+  --muted:#5f6d5a;
+  --line:#d6e0cb;
+  --bg:#fbfdf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(47,93,58,.10);
+  --head-h:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+section{scroll-margin-top:calc(var(--head-h) + 12px)}
+
+/* ===== 吸顶区：公告条 + 页头 ===== */
+.sticky-head{position:sticky;top:0;z-index:60}
+.announce{
+  background:var(--green-deep);
+  color:#eaf3e0;
+  font-size:13.5px;
+  padding:7px 18px;
+  display:flex;
+  gap:18px;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.announce strong{color:var(--amber);font-weight:600}
+.announce .ann-tag{
+  background:rgba(224,160,60,.18);
+  border:1px solid rgba(224,160,60,.5);
+  color:#f5d9a4;
+  border-radius:999px;
+  padding:1px 10px;
+  font-size:12px;
+  letter-spacing:.5px;
+}
+.site-header{
+  background:rgba(251,253,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:800;
+  font-size:19px;
+  letter-spacing:.5px;
+  color:var(--green-deep);
+  white-space:nowrap;
+}
+.logo svg{width:36px;height:36px;flex:none}
+.logo small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:1.5px}
+.main-nav{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.main-nav a{
+  padding:7px 12px;
+  border-radius:10px;
+  font-size:15px;
+  color:var(--muted);
+  transition:.2s;
+}
+.main-nav a:hover{background:var(--green-light);color:var(--green-deep)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:200px;
+  padding:8px 34px 8px 14px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:#fff;
+  font-size:14px;
+  color:var(--ink);
+  outline:none;
+  transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--green-mid);box-shadow:0 0 0 3px rgba(77,124,79,.15);width:230px}
+.search-wrap .s-btn{
+  position:absolute;right:6px;
+  width:26px;height:26px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  color:var(--green-deep);
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 18px;
+  border-radius:999px;
+  font-size:14px;
+  font-weight:600;
+  transition:.2s;
+  white-space:nowrap;
+}
+.btn-primary{background:var(--green-deep);color:#fff}
+.btn-primary:hover{background:var(--green-mid);transform:translateY(-1px)}
+.btn-ghost{background:var(--green-light);color:var(--green-deep)}
+.btn-ghost:hover{background:#d9e8cb}
+.btn-earth{background:var(--earth);color:#fff}
+.btn-earth:hover{background:#75573d}
+.nav-toggle{display:none;font-size:24px;color:var(--green-deep);padding:4px 8px}
+.search-feedback{
+  max-width:1200px;margin:0 auto;
+  padding:0 20px;
+  font-size:13.5px;
+  color:var(--green-mid);
+  min-height:0;
+  overflow:hidden;
+  transition:.2s;
+}
+.search-feedback:not(:empty){padding-bottom:8px}
+.no-result{color:#b0532f}
+
+/* ===== 首屏 ===== */
+.hero{
+  max-width:1200px;
+  margin:28px auto 0;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+  gap:38px;
+  align-items:center;
+}
+.hero-text .kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--green-light);
+  color:var(--green-deep);
+  font-size:13px;font-weight:600;
+  padding:4px 14px;border-radius:999px;
+  letter-spacing:1px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,52px);
+  line-height:1.22;
+  font-weight:900;
+  letter-spacing:1px;
+  margin:18px 0 14px;
+  color:var(--green-deep);
+}
+.hero h1 .hl{
+  color:var(--earth);
+  position:relative;
+  white-space:nowrap;
+}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;
+  background:rgba(224,160,60,.32);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:17px;color:var(--muted);max-width:34em}
+.hero-lead strong{color:var(--ink)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 26px}
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  border-top:1px solid var(--line);
+  padding-top:20px;
+}
+.hero-stats .num{
+  font-size:26px;font-weight:900;color:var(--green-deep);
+  font-variant-numeric:tabular-nums;
+  line-height:1.2;
+}
+.hero-stats .lbl{font-size:12.5px;color:var(--muted);letter-spacing:.5px}
+.hero-visual{
+  position:relative;
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{
+  position:absolute;
+  left:14px;bottom:14px;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(4px);
+  border-radius:12px;
+  padding:8px 14px;
+  font-size:12.5px;
+  color:var(--green-deep);
+  font-weight:600;
+  display:flex;align-items:center;gap:8px;
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#4d7c4f;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+
+/* ===== 通用区块 ===== */
+.section{max-width:1200px;margin:0 auto;padding:64px 20px 0}
+.sec-head{margin-bottom:28px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sec-title{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sec-title h2{
+  font-size:clamp(22px,2.6vw,30px);
+  font-weight:900;
+  color:var(--green-deep);
+  letter-spacing:.5px;
+}
+.sec-title .en{font-size:12px;letter-spacing:3px;color:var(--earth);font-weight:700;text-transform:uppercase}
+.sec-sub{color:var(--muted);font-size:14.5px;max-width:46em}
+.sec-line{height:3px;width:54px;background:var(--amber);border-radius:2px;margin-top:10px}
+
+/* 关键词解析 */
+.explain{
+  background:linear-gradient(160deg,var(--green-light),#f7faf2 70%);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:34px clamp(20px,4vw,44px);
+}
+.explain h2{font-size:clamp(21px,2.4vw,28px);color:var(--green-deep);font-weight:900}
+.explain h3{
+  font-size:17.5px;color:var(--earth);
+  margin:26px 0 8px;font-weight:800;
+  display:flex;align-items:center;gap:9px;
+}
+.explain h3::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--green-mid);transform:rotate(45deg);flex:none}
+.explain p{color:#3c4b37;font-size:15.5px;margin-top:6px;text-align:justify}
+.explain .kw{color:var(--green-deep);font-weight:700;background:rgba(224,160,60,.16);border-radius:4px;padding:0 3px}
+
+/* 焦点 + 视频列表 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-card{
+  background:var(--card);border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  transition:transform .25s, box-shadow .25s;
+}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(47,93,58,.16)}
+.focus-card .thumb{position:relative;overflow:hidden}
+.focus-card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.focus-card:hover .thumb img{transform:scale(1.045)}
+.play-badge{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,transparent 45%,rgba(20,40,22,.45));
+}
+.play-badge svg{width:54px;height:54px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3));transition:.25s}
+.focus-card:hover .play-badge svg{transform:scale(1.1)}
+.focus-body{padding:20px 22px 22px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{
+  font-size:12px;padding:2px 10px;border-radius:999px;
+  background:var(--green-light);color:var(--green-deep);font-weight:600;
+}
+.tag.warm{background:#fbeed6;color:#a26a14}
+.focus-body h3{font-size:20px;font-weight:800;line-height:1.45;color:var(--ink)}
+.focus-body p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.meta-row{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:13px;color:var(--muted);margin-top:14px;
+}
+.meta-row .author{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--green-deep)}
+.avatar{
+  width:26px;height:26px;border-radius:50%;
+  display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex:none;
+}
+.act-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13.5px;color:var(--muted);
+  padding:6px 13px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;
+  transition:.2s;
+}
+.act:hover{border-color:var(--green-mid);color:var(--green-deep)}
+.act.on{background:var(--green-light);border-color:var(--green-mid);color:var(--green-deep);font-weight:700}
+.act svg{width:15px;height:15px}
+
+.video-list{display:flex;flex-direction:column;gap:12px}
+.v-item{
+  display:grid;grid-template-columns:52px minmax(0,1fr) auto;
+  gap:14px;align-items:center;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:14px 16px;
+  transition:.22s;
+}
+.v-item:hover{border-color:var(--green-mid);background:#fdfff9;transform:translateX(3px)}
+.v-num{
+  font-size:19px;font-weight:900;color:var(--earth);
+  font-variant-numeric:tabular-nums;text-align:center;
+}
+.v-item h4{font-size:15.5px;font-weight:700;line-height:1.45;color:var(--ink)}
+.v-item .v-sub{font-size:12.8px;color:var(--muted);margin-top:3px;display:flex;gap:10px;flex-wrap:wrap}
+.v-item .v-sub b{color:var(--green-deep);font-weight:600}
+.mini-act{display:flex;gap:6px}
+.mini-act button{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  border:1px solid var(--line);color:var(--muted);transition:.18s;background:#fff;
+}
+.mini-act button:hover{border-color:var(--green-mid);color:var(--green-deep)}
+.mini-act button.on{background:var(--green-light);color:var(--green-deep);border-color:var(--green-mid)}
+.mini-act svg{width:15px;height:15px}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px;
+  display:flex;flex-direction:column;
+  transition:.25s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic.feat{
+  grid-column:span 2;
+  background:linear-gradient(140deg,#2f5d3a,#3f6f47 65%,#4d7c4f);
+  color:#eef6e6;border:none;
+}
+.topic.feat h3{color:#fff}
+.topic.feat .t-desc{color:#d7e6cf}
+.topic.feat .t-item{border-color:rgba(255,255,255,.18)}
+.topic.feat .t-item:hover{background:rgba(255,255,255,.08)}
+.topic.feat .status{background:rgba(224,160,60,.22);color:#f7dca9}
+.topic.warm{background:var(--earth-light);border-color:#e6d7c2}
+.t-status{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.status{
+  font-size:12px;padding:2px 10px;border-radius:999px;font-weight:700;
+  background:var(--green-light);color:var(--green-deep);
+}
+.status.done{background:#e6eee3;color:#5f7a5c}
+.topic h3{font-size:18.5px;font-weight:800;line-height:1.4;color:var(--ink)}
+.t-desc{font-size:14px;color:var(--muted);margin:8px 0 14px;flex:1}
+.t-item{
+  font-size:13.5px;padding:8px 0;border-top:1px dashed var(--line);
+  color:var(--muted);display:flex;gap:8px;align-items:flex-start;
+}
+.t-item:hover{color:var(--green-deep)}
+.t-item span::before{content:"·";color:var(--amber);font-weight:900;margin-right:6px}
+.topic.feat .t-item{color:#e3efdb}
+
+/* 创作者双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  display:grid;grid-template-columns:64px minmax(0,1fr);
+  gap:16px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;transition:.25s;
+}
+.author-card:hover{border-color:var(--green-mid);box-shadow:var(--shadow)}
+.author-card .avatar{width:64px;height:64px;font-size:22px;border-radius:18px}
+.author-card h3{font-size:17px;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.field{font-size:12px;background:var(--green-light);color:var(--green-deep);padding:1px 9px;border-radius:999px;font-weight:600}
+.author-card .num-line{font-size:12.5px;color:var(--muted);margin:5px 0 8px}
+.author-card .num-line b{color:var(--earth);font-weight:800}
+.author-card p{font-size:14px;color:#4a5a45}
+.author-more{
+  font-size:13px;color:var(--green-deep);font-weight:700;margin-top:10px;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.author-more:hover{color:var(--earth)}
+
+/* 评论：双列短评 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:18px 20px;transition:.22s;
+}
+.comment:hover{border-color:var(--green-mid)}
+.comment:nth-child(3n+2){background:#fbf8f1;border-color:#eadfcc}
+.c-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.c-head .avatar{width:34px;height:34px;font-size:13px;border-radius:12px}
+.c-name{font-weight:700;font-size:14px;color:var(--ink)}
+.c-name span{font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
+.stars{color:var(--amber);font-size:12.5px;letter-spacing:1px;margin-left:auto}
+.comment p{font-size:14px;color:#46543f}
+.c-foot{font-size:12px;color:var(--muted);margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}
+.c-foot .up{color:var(--green-deep);font-weight:600;cursor:pointer}
+
+/* 数据榜单 */
+.rank-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px}
+.rank-board{
+  background:var(--green-deep);color:#eaf3e0;
+  border-radius:var(--radius);padding:26px;
+}
+.rank-board h3{font-size:17px;color:var(--amber);letter-spacing:1px;margin-bottom:16px}
+.rank-row{
+  display:grid;grid-template-columns:34px minmax(0,1fr) auto;
+  gap:12px;align-items:center;
+  padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.16);
+  font-size:14px;
+}
+.rank-row:last-child{border-bottom:none}
+.rank-no{font-weight:900;color:var(--amber);font-variant-numeric:tabular-nums}
+.rank-row .r-title{font-weight:600;color:#f2f8ec;line-height:1.4}
+.rank-row .r-sub{font-size:12px;color:#a9c2a1;margin-top:2px}
+.heat{font-size:12.5px;color:#cbe0bf;font-variant-numeric:tabular-nums;white-space:nowrap}
+.side-cards{display:flex;flex-direction:column;gap:16px}
+.mini-stat{
+  background:var(--earth-light);border-radius:14px;padding:18px 20px;
+  border:1px solid #eadfcc;
+}
+.mini-stat h4{font-size:14.5px;color:var(--earth);font-weight:800;margin-bottom:10px}
+.mini-stat ul li{
+  font-size:14px;color:#5a4a38;padding:7px 0;border-bottom:1px dashed #e3d5bf;
+  display:flex;justify-content:space-between;gap:10px;
+}
+.mini-stat ul li:last-child{border-bottom:none}
+.mini-stat ul li b{color:var(--green-deep)}
+.highlight-note{
+  background:linear-gradient(135deg,#f7ece1,#f2e6d7);
+  border:1px dashed #d9c5a6;border-radius:14px;padding:18px 20px;
+  font-size:14px;color:#6b563c;
+}
+.highlight-note b{color:var(--earth)}
+
+/* 企业动态 + FAQ + 合作 */
+.aux-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px;
+}
+.panel > h2,.panel > h3{
+  font-size:19px;color:var(--green-deep);font-weight:900;margin-bottom:16px;
+  display:flex;align-items:center;gap:9px;
+}
+.panel > h3::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--amber);flex:none}
+.news-item{
+  display:grid;grid-template-columns:88px minmax(0,1fr);
+  gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:none}
+.news-date{font-size:12.5px;color:var(--earth);font-weight:700;font-variant-numeric:tabular-nums}
+.news-item h4{font-size:14.8px;font-weight:700;color:var(--ink)}
+.news-item p{font-size:13px;color:var(--muted);margin-top:2px}
+details.faq{
+  border:1px solid var(--line);border-radius:12px;
+  padding:0 16px;margin-bottom:10px;background:#fff;
+  transition:.2s;
+}
+details.faq[open]{border-color:var(--green-mid);background:#fdfff8}
+details.faq summary{
+  cursor:pointer;padding:13px 0;font-size:14.5px;font-weight:700;
+  color:var(--ink);list-style:none;display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{
+  content:"+";width:20px;height:20px;flex:none;border-radius:6px;
+  background:var(--green-light);color:var(--green-deep);
+  display:grid;place-items:center;font-weight:900;font-size:14px;
+}
+details.faq[open] summary::before{content:"−";background:var(--green-deep);color:#fff}
+details.faq p{font-size:13.8px;color:var(--muted);padding:0 0 14px 30px}
+.partner-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.partner{
+  font-size:13px;font-weight:700;color:var(--green-deep);
+  background:var(--green-light);border-radius:10px;
+  padding:8px 16px;letter-spacing:.5px;
+  transition:.2s;
+}
+.partner:hover{background:#d9e8cb;transform:translateY(-2px)}
+.story-note{font-size:14px;color:#4a5a45;margin-top:12px}
+.story-note b{color:var(--green-deep)}
+
+/* CTA 投稿 */
+.cta-band{
+  margin-top:64px;
+  background:linear-gradient(120deg,#2f5d3a,#48794c 60%,#5d8f57);
+  color:#eef6e6;border-radius:22px;
+  padding:38px clamp(22px,4vw,46px);
+  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  gap:26px;align-items:center;
+  max-width:1200px;margin-left:auto;margin-right:auto;
+  box-shadow:0 18px 40px rgba(47,93,58,.22);
+}
+.cta-band h2{font-size:clamp(21px,2.6vw,28px);font-weight:900}
+.cta-band p{font-size:14.5px;color:#d4e5cc;margin-top:8px;max-width:38em}
+.cta-band .hero-actions{margin:0;justify-content:flex-end}
+.cta-band .btn-primary{background:var(--amber);color:#3a2a10}
+.cta-band .btn-primary:hover{background:#f0b757}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* 页脚 */
+.site-footer{
+  margin-top:64px;
+  background:#1e2f20;color:#b9cbb0;
+  padding:46px 20px 26px;
+}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-top{
+  display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));
+  gap:30px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-brand .logo{color:#eaf3e0}
+.footer-brand .logo small{color:#8ea885}
+.footer-brand p{font-size:13.5px;margin-top:12px;max-width:26em;color:#9ab393}
+.footer-col h4{font-size:14px;color:#e6f0e0;margin-bottom:12px;font-weight:700}
+.footer-col a{display:block;font-size:13.5px;padding:4px 0;color:#9ab393;transition:.2s}
+.footer-col a:hover{color:var(--amber)}
+.footer-bottom{
+  padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12.5px;color:#83997c;
+}
+.footer-bottom .kw{color:#a8c09e}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#22301f;color:#f1f8ea;padding:11px 22px;border-radius:999px;
+  font-size:14px;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,38,24,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:19px;color:var(--green-deep);margin-bottom:8px;font-weight:900}
+.modal p{font-size:14px;color:var(--muted);margin-bottom:16px}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:10px 12px;font-size:14px;font-family:inherit;
+  margin-bottom:12px;outline:none;resize:vertical;
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--green-mid)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:4px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.share-chip{
+  flex:1;min-width:100px;text-align:center;font-size:13.5px;font-weight:700;
+  padding:10px;border-radius:10px;background:var(--green-light);color:var(--green-deep);
+  transition:.2s;
+}
+.share-chip:hover{background:#d9e8cb}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--green-deep);color:#fff;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(47,93,58,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-mid);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;gap:26px}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/10}
+  .focus-grid,.rank-wrap,.aux-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic.feat{grid-column:span 2}
+  .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .cta-band .hero-actions{justify-content:flex-start}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:calc(var(--head-h) - 12px);
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:10px 20px 16px;
+    box-shadow:0 14px 24px rgba(0,0,0,.08);gap:2px}
+  .main-nav.open{display:flex}
+  .header-inner{position:relative}
+  .nav-toggle{display:block;order:3;margin-left:auto}
+  .header-tools{margin-left:0;order:2}
+  .main-nav{margin-left:0}
+}
+@media (max-width:720px){
+  .author-grid,.comment-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .topic.feat{grid-column:span 1}
+  .search-wrap input{width:140px}
+  .search-wrap input:focus{width:160px}
+  .v-item{grid-template-columns:40px minmax(0,1fr);}
+  .mini-act{grid-column:1/-1;justify-content:flex-end}
+  .footer-top{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .hero-stats .num{font-size:21px}
+  .news-item{grid-template-columns:1fr;gap:2px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="announce">
+    <span class="ann-tag">官方发布</span>
+    <span><strong>2026 春季企划《山野春色·第二季》</strong> 首批 12 支原创高清短片已上线</span>
+    <span>·</span>
+    <span>「春山拍摄攻略」专题开放投稿，12 月 20 日截止</span>
+    <span>·</span>
+    <span>创作者扶持计划新增 30 个名额</span>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="山野春色官方网站首页">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2f5d3a"/><path d="M10 46 L26 20 L38 38 L46 28 L54 46 Z" fill="#cfe6b8"/><circle cx="46" cy="18" r="6" fill="#f2c14e"/></svg>
+        <span>山野春色<small>SHANYE CHUNSE</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#selected">精选内容</a>
+        <a href="#explain">关键词解析</a>
+        <a href="#topics">春季企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索山野春色内容" aria-label="搜索站内内容">
+          <button class="s-btn" id="searchBtn" aria-label="执行搜索">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+        </div>
+        <button class="btn btn-primary" id="submitBtn">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" aria-live="polite"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-label="品牌首屏">
+    <div class="hero-text">
+      <span class="kicker">官方网站 · 品牌出品</span>
+      <h1>山野春色 · 把<span class="hl">春山</span>拍给你看</h1>
+      <p class="hero-lead">作为国内垂直山野与自然影像领域的原创视频品牌，我们以<strong>高清、专业、正版</strong>为底线，陪伴每一位热爱户外的人走进山野，记录属于这片土地的春色与温度。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#selected">浏览精选内容</a>
+        <a class="btn btn-ghost" href="#topics">查看春季企划</a>
+        <a class="btn btn-earth" href="#creators">认识创作者</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="num">1,860+</div><div class="lbl">原创高清视频</div></div>
+        <div><div class="num">248万</div><div class="lbl">社区用户关注</div></div>
+        <div><div class="num">96.4%</div><div class="lbl">内容好评口碑</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 680'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23cfe6f2'/%3E%3Cstop offset='1' stop-color='%23eef6e2'/%3E%3C/linearGradient%3E%3ClinearGradient id='m1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%236a8f74'/%3E%3Cstop offset='1' stop-color='%234d7c4f'/%3E%3C/linearGradient%3E%3ClinearGradient id='m2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%234a7350'/%3E%3Cstop offset='1' stop-color='%232f5d3a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='680' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='130' r='58' fill='%23f6d98a' opacity='.9'/%3E%3Ccircle cx='620' cy='130' r='90' fill='%23f6d98a' opacity='.25'/%3E%3Cpath d='M0 420 L150 260 L280 380 L400 230 L540 400 L660 300 L800 430 L800 680 L0 680 Z' fill='url(%23m1)'/%3E%3Cpath d='M0 520 L120 420 L240 500 L360 380 L500 510 L620 430 L800 540 L800 680 L0 680 Z' fill='url(%23m2)'/%3E%3Cpath d='M0 600 Q200 560 400 596 Q600 632 800 590 L800 680 L0 680 Z' fill='%238a6b4d' opacity='.55'/%3E%3Cg fill='%23f2f7e8' opacity='.9'%3E%3Ccircle cx='230' cy='560' r='5'/%3E%3Ccircle cx='270' cy='585' r='4'/%3E%3Ccircle cx='330' cy='568' r='5'/%3E%3Ccircle cx='410' cy='600' r='4'/%3E%3Ccircle cx='470' cy='574' r='5'/%3E%3Ccircle cx='530' cy='604' r='4'/%3E%3C/g%3E%3Cg stroke='%232f5d3a' stroke-width='5' fill='none' opacity='.8'%3E%3Cpath d='M120 470 q10 -70 4 -110'/%3E%3Cpath d='M126 400 q30 -18 44 -12'/%3E%3Cpath d='M128 440 q-26 -14 -38 -6'/%3E%3C/g%3E%3Cg fill='%23b8d9a0'%3E%3Ccircle cx='176' cy='384' r='9'/%3E%3Ccircle cx='92' cy='430' r='8'/%3E%3C/g%3E%3C/svg%3E" alt="春日山脊线与返青草坡组成的山野主视觉" width="800" height="680">
+      <div class="hero-badge"><span class="dot"></span>春季机位更新中 · 每日 20:00 上线</div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="section" id="explain" aria-label="关键词深度解析">
+    <div class="explain">
+      <h2>读懂「山野春色」：一个自然影像品牌的内容方法</h2>
+      <p>「山野春色」不只是一个季节性的描述词，它同时是我们这家视频品牌的名字、内容的方向与判断标准。在这份关键词解析里，我们想把品牌的选题逻辑、拍摄原则与社区运营方式讲清楚，让第一次来到这里的人，能快速理解山野春色在做什么、为什么值得信赖。</p>
+
+      <h3>从四个字出发：山、野、春、色</h3>
+      <p>「山」指向地形与视野，是构图的骨架；「野」强调不被人工修饰的真实状态，是内容的底线；「春」是时间坐标，也是生长与复苏的情绪；「色」则落到影像的质感，是色彩、光线与清晰度。作为垂直领域的原创视频品牌，我们把山野春色拆成这四个可执行的维度：选择有起伏的山体作为画面主体，保留野生气息而不做过度布景，在春季三到五月集中拍摄返青与花期，最后用统一的调色标准保证高清画质下的自然色彩。这样的拆分让每一支片子都有明确的拍摄任务，而不只是随手记录。</p>
+
+      <h3>内容生态：创作者、企业与社区三方共建</h3>
+      <p>山野春色的内容生态由三部分组成。第一是签约与邀请的创作者，他们长期在山野实地行走，具备路线判断与拍摄器材的实操经验；第二是品牌自制企划，由编辑部统一策划春季专题、四季机位与设备测评，保证更新节奏稳定；第三是社区投稿，任何用户可以上传自己在山野拍到的春色片段，通过审核后进入公开内容池。我们坚持原创与正版，所有素材均标注来源与拍摄地点，不做拼接搬运。目前平台累计 1860 余支原创视频，覆盖山脊、溪谷、草甸、林缘四类场景，形成了可检索、可复用的春季影像资料库。</p>
+
+      <h3>品质标准与拍摄方法</h3>
+      <p>在品质上，我们给创作者提供了一份公开的拍摄手册：日出前后四十分钟是春季山野的黄金时段，侧逆光能勾勒草叶边缘的茸毛；山脊构图建议保留三分之一的天空，让春云有呼吸空间；溪谷场景注意水流速度，快门控制在一比四到一比十五之间可得到丝滑质感。调色方面，我们要求保留土壤与树皮的暖色，压低人工过饱和的荧光绿，让山野春色呈现出更接近肉眼所见的温度。每支片子在上线前会经过清晰度、色彩、音轨与人声四个维度的校验，不合格的内容会退回修改，这也是我们对「高清、专业」四个字的实际投入。</p>
+
+      <h3>社区活力：让春色被持续看见</h3>
+      <p>一个自然影像品牌如果只有成片，热度会随季节消退。所以我们把社区建设放在与内容同等重要的位置：每周固定的机位打卡、每月一次的主题投票、每季度一场山野拍摄比赛，以及新人扶持与官方攻略更新，形成可持续的参与闭环。用户在社区里不只是观看者，更是内容的共同维护者——有人补充路线，有人分享天气窗口，有人整理素材下载规范。正是这种持续运营的真实关系，让山野春色这个品牌拥有了温度，也让我们在同类内容中形成了自己的影响力与口碑。</p>
+    </div>
+  </section>
+
+  <!-- 精选内容 -->
+  <section class="section" id="selected" aria-label="精选视频内容">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><h2>今日精选 · 山野春色影像</h2><span class="en">Featured</span></div>
+        <div class="sec-line"></div>
+        <p class="sec-sub">由编辑部与创作者共同挑选的本周重点内容，全部为平台原创高清正片，含完整拍摄信息与路线摘要。</p>
+      </div>
+      <a class="btn btn-ghost" href="#topics">全部春季企划 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="thumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='s1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f7e7c6'/%3E%3Cstop offset='1' stop-color='%23f2f7e6'/%3E%3C/linearGradient%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%237ba36f'/%3E%3Cstop offset='1' stop-color='%23365f3c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23s1)'/%3E%3Ccircle cx='160' cy='110' r='46' fill='%23f3c96b'/%3E%3Cpath d='M0 300 L130 190 L250 290 L380 170 L510 300 L640 220 L800 320 L800 450 L0 450 Z' fill='url(%23g1)'/%3E%3Cpath d='M0 380 L110 315 L230 375 L360 300 L500 385 L640 330 L800 395 L800 450 L0 450 Z' fill='%232c5132' opacity='.9'/%3E%3Cg stroke='%23f3c96b' stroke-width='3' opacity='.7'%3E%3Cpath d='M300 130 q14 22 0 44'/%3E%3Cpath d='M420 100 q18 26 0 52'/%3E%3Cpath d='M540 140 q14 20 0 40'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Ccircle cx='90' cy='70' r='3'/%3E%3Ccircle cx='240' cy='55' r='2.6'/%3E%3Ccircle cx='380' cy='80' r='3'/%3E%3Ccircle cx='640' cy='70' r='2.6'/%3E%3C/g%3E%3C/svg%3E" alt="清晨逆光下的返青山脊与薄雾云海" width="800" height="450">
+          <div class="play-badge">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="rgba(47,93,58,.78)"/><path d="M26 20 L46 32 L26 44 Z" fill="#fff"/></svg>
+          </div>
+        </div>
+        <div class="focus-body">
+          <div class="tag-row"><span class="tag">重点推荐</span><span class="tag warm">春天机位</span><span class="tag">原创高清</span></div>
+          <h3>日出四十分钟：在返青山脊上等一场云海</h3>
+          <p>从海拔 1200 米的林缘开始徒步，用固定机位记录春雾散开的全过程，包含路线、光位与镜头选择说明，适合准备第一次上山拍摄的新手参考。</p>
+          <div class="meta-row">
+            <span class="author"><span class="avatar" style="background:#4d7c4f">林</span>林间拾光</span>
+            <span>播放 42.6万</span>
+            <span>点赞 3.1万</span>
+            <span>收藏 1.8万</span>
+          </div>
+          <div class="act-row">
+            <button class="act like-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg><span>点赞</span></button>
+            <button class="act fav-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg><span>收藏</span></button>
+            <button class="act" data-share>分享</button>
+            <button class="act" data-report>反馈</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="video-list" id="videoList">
+        <div class="v-item" data-keys="溪谷 春水 慢门">
+          <div class="v-num">02</div>
+          <div>
+            <h4>春水初涨：溪谷慢门拍摄实拍手记</h4>
+            <div class="v-sub"><b>溪谷徒步</b><span>播放 26.4万</span><span>收藏 9,120</span></div>
+          </div>
+          <div class="mini-act">
+            <button class="like-btn" aria-label="点赞溪谷视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg></button>
+            <button class="fav-btn" aria-label="收藏溪谷视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg></button>
+          </div>
+        </div>
+        <div class="v-item" data-keys="草甸 航拍 花海">
+          <div class="v-num">03</div>
+          <div>
+            <h4>低空掠过：高山草甸的返青色谱</h4>
+            <div class="v-sub"><b>航拍草甸</b><span>播放 21.8万</span><span>收藏 7,640</span></div>
+          </div>
+          <div class="mini-act">
+            <button class="like-btn" aria-label="点赞草甸视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg></button>
+            <button class="fav-btn" aria-label="收藏草甸视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg></button>
+          </div>
+        </div>
+        <div class="v-item" data-keys="新手 装备 清单">
+          <div class="v-num">04</div>
+          <div>
+            <h4>新手第一次上山，包里到底要装什么</h4>
+            <div class="v-sub"><b>实用技巧</b><span>播放 33.2万</span><span>收藏 1.4万</span></div>
+          </div>
+          <div class="mini-act">
+            <button class="like-btn" aria-label="点赞新手装备视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg></button>
+            <button class="fav-btn" aria-label="收藏新手装备视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg></button>
+          </div>
+        </div>
+        <div class="v-item" data-keys="林缘 花期 植物">
+          <div class="v-num">05</div>
+          <div>
+            <h4>林缘线的花期地图：从三月开到五月</h4>
+            <div class="v-sub"><b>知识科普</b><span>播放 18.7万</span><span>收藏 6,380</span></div>
+          </div>
+          <div class="mini-act">
+            <button class="like-btn" aria-label="点赞花期地图视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg></button>
+            <button class="fav-btn" aria-label="收藏花期地图视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg></button>
+          </div>
+        </div>
+        <div class="v-item" data-keys="在地 村落 访谈">
+          <div class="v-num">06</div>
+          <div>
+            <h4>在山脚村住三天，听老人讲春天的规矩</h4>
+            <div class="v-sub"><b>在地文化</b><span>播放 15.9万</span><span>收藏 5,210</span></div>
+          </div>
+          <div class="mini-act">
+            <button class="like-btn" aria-label="点赞在地文化视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 1.8V9h5.2a2 2 0 011.9 2.6l-2.1 7A2 2 0 0117 20H7"/></svg></button>
+            <button class="fav-btn" aria-label="收藏在地文化视频"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A3.6 3.6 0 0112 8a3.6 3.6 0 017 2.6C19 15.4 12 20 12 20z"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 / 企划 -->
+  <section class="section" id="topics" aria-label="春季企划专题">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><h2>春季企划 · 山野春色专题</h2><span class="en">Series</span></div>
+        <div class="sec-line"></div>
+        <p class="sec-sub">品牌自制企划由编辑部统一策划，按季节持续更新，所有专题均开放社区投稿与路线补充。</p>
+      </div>
+    </div>
+    <div class="topic-grid">
+      <article class="topic feat">
+        <div class="t-status"><span class="status">更新中 · 12 支已上线</span><span style="font-size:12px;color:#c9dfc0">官方企划</span></div>
+        <h3>《山野春色·第二季》：沿着返青线向北走</h3>
+        <p class="t-desc">第二季把镜头从低海拔溪谷一路推到高山草甸，记录春天在垂直高度上推进的节奏。每支片子附机位坐标、最佳时段与天气窗口，是今年春季最完整的山野春色影像合集。</p>
+        <a class="t-item" href="#selected"><span>EP01 溪谷醒来的第一周</span></a>
+        <a class="t-item" href="#selected"><span>EP02 山脊云海的四十分钟</span></a>
+        <a class="t-item" href="#selected"><span>EP03 草甸返青的色谱变化</span></a>
+      </article>
+      <article class="topic warm">
+        <div class="t-status"><span class="status">征集中</span><span style="font-size:12px;color:#a26a14">社区共创</span></div>
+        <h3>春山拍摄攻略征集</h3>
+        <p class="t-desc">把你的路线、机位和时间写下来，通过审核后进入官方攻略库，署名展示。12 月 20 日截止。</p>
+        <a class="t-item" href="#submitCta"><span>攻略投稿入口</span></a>
+        <a class="t-item" href="#faq"><span>投稿规范说明</span></a>
+        <a class="t-item" href="#news"><span>往期入选名单</span></a>
+      </article>
+      <article class="topic">
+        <div class="t-status"><span class="status">长期更新</span><span style="font-size:12px;color:var(--muted)">工具向</span></div>
+        <h3>设备与后期测评</h3>
+        <p class="t-desc">不吹参数，只讲山野场景下的真实表现：低温续航、防抖、色彩还原与便携性。</p>
+        <a class="t-item" href="#voices"><span>微单在零度环境的续航实测</span></a>
+        <a class="t-item" href="#voices"><span>手机拍山野的六个可控参数</span></a>
+        <a class="t-item" href="#voices"><span>轻量三脚架的取舍清单</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="section" id="creators" aria-label="创作者矩阵">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><h2>创作者矩阵 · 山野春色的记录者</h2><span class="en">Creators</span></div>
+        <div class="sec-line"></div>
+        <p class="sec-sub">他们长期在山野实地行走，是这个品牌最真实的内容来源。点击卡片可查看作者档案。</p>
+      </div>
+    </div>
+    <div class="author-grid">
+      <article class="author-card">
+        <div class="avatar" style="background:#4d7c4f">林</div>
+        <div>
+          <h3>林间拾光 <span class="field">山脊风光</span></h3>
+          <div class="num-line">作品 <b>216</b> 支 · 粉丝 <b>38.6万</b></div>
+          <p>常年在海拔 1500 米以上活动，擅长用固定机位等待光线变化。拍过四季山脊，最喜欢的还是春天草叶刚返青的那两周，他说那是整座山最松软的时候。</p>
+          <a class="author-more author-link" href="#creators" data-author="林间拾光">查看作者档案 →</a>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:#8a6b4d">溪</div>
+        <div>
+          <h3>溪边阿野 <span class="field">溪谷徒步</span></h3>
+          <div class="num-line">作品 <b>174</b> 支 · 粉丝 <b>29.2万</b></div>
+          <p>偏爱低海拔溪谷与林下空间，脚步很慢，镜头更慢。她的片子里常能听到水声与人声同时出现，被社区称为「最适合春天下午看的山野频道」。</p>
+          <a class="author-more author-link" href="#creators" data-author="溪边阿野">查看作者档案 →</a>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:#e0a03c">云</div>
+        <div>
+          <h3>云上小站 <span class="field">航拍草甸</span></h3>
+          <div class="num-line">作品 <b>132</b> 支 · 粉丝 <b>21.7万</b></div>
+          <p>把航拍当作观察地形的方式，而不是炫技。他习惯先走完全程再用低空补镜头，因此画面里的草甸层次格外清楚，是山野春色春季企划的固定合作创作者。</p>
+          <a class="author-more author-link" href="#creators" data-author="云上小站">查看作者档案 →</a>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar" style="background:#2f5d3a">南</div>
+        <div>
+          <h3>南坡记 <span class="field">在地文化</span></h3>
+          <div class="num-line">作品 <b>98</b> 支 · 粉丝 <b>16.4万</b></div>
+          <p>关注山脚村落与人，镜头常交给当地老人和放牧者。他相信山野春色不只是风景，更是人如何安排自己的生活节奏，访谈类内容因此带有很强的现场感。</p>
+          <a class="author-more author-link" href="#creators" data-author="南坡记">查看作者档案 →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 口碑 + 榜单 -->
+  <section class="section" id="voices" aria-label="用户口碑与数据榜单">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><h2>用户口碑 · 数据里的山野春色</h2><span class="en">Voices</span></div>
+        <div class="sec-line"></div>
+        <p class="sec-sub">来自社区的真实反馈与热度统计，所有数据由平台内容系统按周更新。</p>
+      </div>
+    </div>
+    <div class="rank-wrap">
+      <div class="rank-board">
+        <h3>本周热度榜 · 山野春色</h3>
+        <div class="rank-row"><span class="rank-no">01</span><div><div class="r-title">日出四十分钟：在返青山脊上等一场云海</div><div class="r-sub">林间拾光 · 春天机位</div></div><span class="heat">98.2</span></div>
+        <div class="rank-row"><span class="rank-no">02</span><div><div class="r-title">新手第一次上山，包里到底要装什么</div><div class="r-sub">南坡记 · 实用技巧</div></div><span class="heat">94.6</span></div>
+        <div class="rank-row"><span class="rank-no">03</span><div><div class="r-title">春水初涨：溪谷慢门拍摄实拍手记</div><div class="r-sub">溪边阿野 · 溪谷徒步</div></div><span class="heat">91.3</span></div>
+        <div class="rank-row"><span class="rank-no">04</span><div><div class="r-title">低空掠过：高山草甸的返青色谱</div><div class="r-sub">云上小站 · 航拍草甸</div></div><span class="heat">88.7</span></div>
+        <div class="rank-row"><span class="rank-no">05</span><div><div class="r-title">林缘线的花期地图：从三月开到五月</div><div class="r-sub">林间拾光 · 知识科普</div></div><span class="heat">85.1</span></div>
+        <div class="rank-row"><span class="rank-no">06</span><div><div class="r-title">在山脚村住三天，听老人讲春天的规矩</div><div class="r-sub">南坡记 · 在地文化</div></div><span class="heat">82.4</span></div>
+      </div>
+      <div class="side-cards">
+        <div class="mini-stat">
+          <h4>新人榜 · 本月首发电量</h4>
+          <ul>
+            <li><span>拾春笔记</span><b>+2.4万</b></li>
+            <li><span>北坡的风</span><b>+1.9万</b></li>
+            <li><span>苔与石</span><b>+1.3万</b></li>
+          </ul>
+        </div>
+        <div class="highlight-note">
+          <b>口碑摘要：</b>近 30 天社区共产生 4,126 条有效评价，其中「画质清晰」「路线有用」「节奏舒服」被提及最多，综合好评率 96.4%。官方每月整理一次反馈，用于调整企划方向。
+        </div>
+      </div>
+    </div>
+
+    <div class="comment-grid" style="margin-top:26px">
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#4d7c4f">青</span><span class="c-name">青苔地衣<span>2026-11-18</span></span><span class="stars">★★★★★</span></div>
+        <p>按着 EP02 的机位去了一次，虽然没有云海，但光线确实和我自己瞎拍完全不一样。第一次觉得等日出不无聊。</p>
+        <div class="c-foot"><span class="up">有用 86</span><span>回复 4</span></div>
+      </article>
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#8a6b4d">木</span><span class="c-name">木野旅行<span>2026-11-15</span></span><span class="stars">★★★★☆</span></div>
+        <p>内容质量很稳定，就是希望溪谷那一组能多标一下水深和建议鞋款，带小孩的家庭会比较需要这类提醒。</p>
+        <div class="c-foot"><span class="up">有用 52</span><span>回复 7</span></div>
+      </article>
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#e0a03c">北</span><span class="c-name">北坡的风<span>2026-11-12</span></span><span class="stars">★★★★★</span></div>
+        <p>投稿过一次，编辑给的意见非常具体，连画面里多余的枯枝都圈出来了。改完再发，数据明显更好，这点很服气。</p>
+        <div class="c-foot"><span class="up">有用 71</span><span>回复 2</span></div>
+      </article>
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#2f5d3a">苔</span><span class="c-name">苔与石<span>2026-11-09</span></span><span class="stars">★★★★★</span></div>
+        <p>冲着关键词解析那篇来的，没想到真的把「怎么拍」写清楚了。作为垂直领域能讲这么细的平台不多。</p>
+        <div class="c-foot"><span class="up">有用 63</span><span>回复 3</span></div>
+      </article>
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#5d8f57">春</span><span class="c-name">春分之后<span>2026-11-05</span></span><span class="stars">★★★★☆</span></div>
+        <p>建议增加夜间山野的内容，春天晚上的虫鸣和星空也很值得拍。整体社区氛围很好，没有争吵。</p>
+        <div class="c-foot"><span class="up">有用 39</span><span>回复 5</span></div>
+      </article>
+      <article class="comment">
+        <div class="c-head"><span class="avatar" style="background:#b0532f">石</span><span class="c-name">石阶路<span>2026-10-30</span></span><span class="stars">★★★★★</span></div>
+        <p>下载的素材包标注了拍摄地和时间，用在课程里很安心，正版授权这点确实省事，希望继续保持。</p>
+        <div class="c-foot"><span class="up">有用 47</span><span>回复 1</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 企业动态 + FAQ + 合作 -->
+  <section class="section" id="news" aria-label="企业动态与合作">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title"><h2>企业动态 · 官方发布</h2><span class="en">Newsroom</span></div>
+        <div class="sec-line"></div>
+        <p class="sec-sub">品牌最新进展、内容更新与共创计划，均以官方发布为准。</p>
+      </div>
+    </div>
+    <div class="aux-grid">
+      <div class="panel">
+        <h3>近期动态</h3>
+        <div class="news-item">
+          <div class="news-date">2026-11-26</div>
+          <div><h4>山野春色获评年度优质原创内容品牌</h4><p>凭借持续的春季企划与稳定的正版素材管理，获得行业媒体年度评选推荐。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-11-20</div>
+          <div><h4>创作者扶持计划新增 30 个名额</h4><p>面向坚持实地拍摄的新人创作者，提供设备支持与编辑一对一指导，报名入口已开放。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-11-12</div>
+          <div><h4>高清素材库完成春季分类重构</h4><p>新增按地形、时段、天气三类标签的检索方式，下载与授权说明同步更新。</p></div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2026-11-03</div>
+          <div><h4>社区公约 2.0 上线，明确素材署名规范</h4><p>进一步保护原创者权益，平台内容生态的透明度和可追溯性得到提升。</p></div>
+        </div>
+        <div class="partner-row">
+          <span class="partner">山地户外协会</span>
+          <span class="partner">自然纪录影像社</span>
+          <span class="partner">青野装备</span>
+          <span class="partner">林下环保基金会</span>
+        </div>
+      </div>
+
+      <div class="panel" id="faq">
+        <h3>常见问题</h3>
+        <details class="faq" open>
+          <summary>山野春色的内容都是原创的吗？</summary>
+          <p>是的。平台所有标注官方的视频均由品牌自制或签约创作者授权，社区投稿需通过原创审核，素材均保留拍摄者署名与来源信息。</p>
+        </details>
+        <details class="faq">
+          <summary>如何参与春季企划的投稿？</summary>
+          <p>点击页面右上角「投稿入口」，填写标题、拍摄地与简要说明并上传视频链接。审核周期通常为 5 个工作日，入选后会收到编辑的具体修改建议。</p>
+        </details>
+        <details class="faq">
+          <summary>素材下载可以用于商业用途吗？</summary>
+          <p>基础素材仅限个人学习与教学使用；商业用途需提交授权申请，平台会在 3 个工作日内回复并说明使用范围与署名要求。</p>
+        </details>
+        <details class="faq">
+          <summary>春季机位信息多久更新一次？</summary>
+          <p>每个季节更新一轮，春季机位集中在 3 月至 5 月按周补充。遇到天气突变时，编辑部会在公告条与动态区同步提示。</p>
+        </details>
+        <details class="faq">
+          <summary>新手没有专业设备能投稿吗？</summary>
+          <p>可以。我们更看重内容与真实感受，手机拍摄只要画质清晰、信息完整即可投稿，编辑也会给出针对性的改进建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="cta-band" id="submitCta" aria-label="投稿与关注">
+    <div>
+      <h2>把你看见的山野春色，交给更多人</h2>
+      <p>无论是十分钟的溪谷慢镜，还是一段偶尔拍到的花期，只要真实、清晰、有信息，都值得被记录。投稿入口长期开放，官方编辑会逐条回复。</p>
+    </div>
+    <div class="hero-actions">
+      <button class="btn btn-primary" id="submitBtn2">立即投稿</button>
+      <button class="btn btn-ghost" id="copyBtn">复制官网链接</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <svg viewBox="0 0 64 64" aria-hidden="true" width="34" height="34"><rect width="64" height="64" rx="14" fill="#4d7c4f"/><path d="M10 46 L26 20 L38 38 L46 28 L54 46 Z" fill="#cfe6b8"/><circle cx="46" cy="18" r="6" fill="#f2c14e"/></svg>
+          <span>山野春色<small>SHANYE CHUNSE</small></span>
+        </a>
+        <p>山野春色官方网站 · 专注自然户外与春季山野影像的原创视频品牌，坚持正版高清与真实记录，与创作者一同持续运营值得信赖的内容生态。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容</h4>
+        <a href="#selected">今日精选</a>
+        <a href="#topics">春季企划</a>
+        <a href="#explain">关键词解析</a>
+        <a href="#voices">热度榜单</a>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#submitCta">投稿入口</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="footer-col">
+        <h4>企业</h4>
+        <a href="#news">企业动态</a>
+        <a href="#news">合作品牌</a>
+        <a href="#faq">素材授权</a>
+        <a href="#top">回到首页</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 山野春色 · 品牌官方网站 版权所有 | 持续运营中 | 备案号：京ICP备2026000000号</span>
+      <span class="kw">原创 · 正版 · 高清 · 专业 · 值得信赖</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var videoItems = Array.prototype.slice.call(document.querySelectorAll('#videoList .v-item'));
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      feedback.textContent = '';
+      videoItems.forEach(function(i){ i.style.display = ''; });
+      return;
+    }
+    var hits = 0;
+    videoItems.forEach(function(item){
+      var text = item.textContent + ' ' + (item.getAttribute('data-keys') || '');
+      var match = text.indexOf(q) > -1;
+      item.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    if(hits > 0){
+      feedback.innerHTML = '找到 <b>' + hits + '</b> 条与「' + q.replace(/[<>&]/g,'') + '」相关的山野春色内容，已为你筛选显示。';
+    }else{
+      feedback.innerHTML = '<span class="no-result">暂未找到与「' + q.replace(/[<>&]/g,'') + '」直接相关的内容，可尝试「溪谷」「草甸」「攻略」等关键词。</span>';
+      videoItems.forEach(function(i){ i.style.display = ''; });
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()){ feedback.textContent=''; videoItems.forEach(function(i){ i.style.display=''; }); } });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var txt = btn.querySelector('span');
+      if(txt){ txt.textContent = on ? '已赞 +1' : '点赞'; }
+      toast(on ? '已点赞，感谢支持原创' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var svg = btn.querySelector('svg');
+      if(svg){ svg.setAttribute('fill', on ? 'currentColor' : 'none'); }
+      toast(on ? '已收藏到「山野春色」收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 分享 / 反馈 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  function openModal(html){
+    box.innerHTML = html;
+    mask.classList.add('show');
+    bindModal();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  function bindModal(){
+    var close = box.querySelector('[data-close]');
+    if(close) close.addEventListener('click', closeModal);
+    box.querySelectorAll('[data-share-chip]').forEach(function(chip){
+      chip.addEventListener('click', function(){
+        var name = chip.getAttribute('data-share-chip');
+        if(name === '链接'){
+          copyText('shanyechunse.example');
+        }else{
+          toast('已复制分享内容，可粘贴到' + name);
+        }
+      });
+    });
+  }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制'); });
+    }else{
+      toast('链接已复制');
+    }
+  }
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){
+      openModal('<h3>分享这支山野春色</h3><p>把好内容分享给同样喜欢山野的人，让春天的画面被更多人看见。</p><div class="share-row"><button class="share-chip" data-share-chip="微信">微信</button><button class="share-chip" data-share-chip="微博">微博</button><button class="share-chip" data-share-chip="QQ">QQ</button><button class="share-chip" data-share-chip="链接">复制链接</button></div><div class="modal-actions"><button class="btn btn-ghost" data-close>关闭</button></div>');
+    });
+  });
+  document.querySelectorAll('[data-report]').forEach(function(b){
+    b.addEventListener('click', function(){
+      openModal('<h3>反馈与举报</h3><p>如内容存在版权或信息问题，请留下说明，我们会在 3 个工作日内处理。</p><textarea rows="3" placeholder="请描述问题，例如画面信息不实、素材未署名等"></textarea><input type="text" placeholder="联系方式（选填）"><div class="modal-actions"><button class="btn btn-ghost" data-close>取消</button><button class="btn btn-primary" id="reportSend">提交</button></div>');
+      var send = box.querySelector('#reportSend');
+      if(send) send.addEventListener('click', function(){ toast('反馈已提交，编辑会尽快处理'); closeModal(); });
+    });
+  });
+
+  /* 投稿弹窗 */
+  function openSubmit(){
+    openModal('<h3>投稿山野春色</h3><p>请填写标题与拍摄地，我们更看重真实与信息完整，审核结果将在 5 个工作日内回复。</p><input type="text" placeholder="标题，例如：四月山脊的返青记录"><input type="text" placeholder="拍摄地 / 海拔 / 日期"><textarea rows="3" placeholder="简要说明拍摄内容与你想表达的感受"></textarea><div class="modal-actions"><button class="btn btn-ghost" data-close>取消</button><button class="btn btn-primary" id="submitSend">提交稿件</button></div>');
+    var send = box.querySelector('#submitSend');
+    if(send) send.addEventListener('click', function(){ toast('稿件已提交，请留意官方回复'); closeModal(); });
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+
+  /* 作者弹窗 */
+  document.querySelectorAll('.author-link').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var name = a.getAttribute('data-author');
+      var card = a.closest('.author-card');
+      var field = card.querySelector('.field') ? card.querySelector('.field').textContent : '';
+      var nums = card.querySelector('.num-line').textContent;
+      var intro = card.querySelector('p').textContent;
+      openModal('<h3>' + name + ' · ' + field + '</h3><p>' + nums + '</p><p>' + intro + '</p><p style="font-size:13px;color:#5f6d5a">长期参与山野春色春季企划，所有作品均为平台原创高清正片，可在创作者主页查看完整合集。</p><div class="modal-actions"><button class="btn btn-ghost" data-close>关闭</button><button class="btn btn-primary" data-close>关注创作者</button></div>');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){ copyText('shanyechunse.example'); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 数据数字轻微滚动 */
+  var nums = document.querySelectorAll('.hero-stats .num');
+  function animateEl(el, targetText){
+    el.textContent = targetText;
+  }
+  var io = null;
+  if('IntersectionObserver' in window){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.2});
+    nums.forEach(function(n){
+      n.style.opacity = '0';
+      n.style.transform = 'translateY(8px)';
+      n.style.transition = 'opacity .6s ease, transform .6s ease';
+      io.observe(n);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
